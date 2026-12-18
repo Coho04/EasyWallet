@@ -43,7 +43,7 @@ dependencies:
   url_launcher: ^6.3.3
   permission_handler: ^13.1.1
   path: ^1.9.1
-  home_widget: ^0.10.0
+  home_widget: ^0.11.0
   collection: ^1.19.1
   sentry_flutter: ^10.8.0
   http: ^1.7.0
