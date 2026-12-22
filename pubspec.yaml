@@ -45,7 +45,7 @@ dependencies:
   path: ^1.9.1
   home_widget: ^0.11.0
   collection: ^1.19.1
-  sentry_flutter: ^10.8.0
+  sentry_flutter: ^10.9.0
   http: ^1.7.0
   icloud_storage: ^2.2.0
   image: ^4.13.1
