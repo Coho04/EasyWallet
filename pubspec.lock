@@ -1126,18 +1126,18 @@ packages:
     dependency: "direct main"
     description:
       name: syncfusion_flutter_charts
-      sha256: "01920d84fcc83d92eaca6fdd4664c3b2f1c25b5074fe935640975625db3c86e2"
+      sha256: "7d3291fac44072747442af510fef890ec5687f33ee45023a10ac14413a05090e"
       url: "https://pub.dev"
     source: hosted
-    version: "36.1.28"
+    version: "36.1.30"
   syncfusion_flutter_core:
     dependency: transitive
     description:
       name: syncfusion_flutter_core
-      sha256: "880c3048a82a80d34b38970c502b8229c3b2f44286ca959b7a97f4ba83ea6cc7"
+      sha256: a0553888f618fed66b7c703422f4a800e2134140ca18832d4494a6f84fdb4f71
       url: "https://pub.dev"
     source: hosted
-    version: "36.1.28"
+    version: "36.1.30"
   synchronized:
     dependency: transitive
     description:
