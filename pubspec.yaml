@@ -48,7 +48,7 @@ dependencies:
   sentry_flutter: ^10.10.0
   http: ^1.7.0
   icloud_storage: ^2.2.0
-  image: ^4.13.1
+  image: ^4.15.1
   local_auth: ^3.0.4
   file_picker: ^13.6.3
   auto_size_text: ^3.0.0
